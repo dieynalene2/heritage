@@ -1,0 +1,21 @@
+{
+    "name": "dieylene/propoo1",
+    "autoload": {
+       
+        "psr-4": {
+            "App\\": "src/",
+            "App\\HTTP\\": "src/Controller",
+            "App\\Core\\": "src/Core",
+            "App\\Model\\": "src/Repository",
+            "App\\Entity\\": "src/Entity",
+            "App\\Service\\": "src/Service"
+        }
+    },
+    "authors": [
+        {
+            "name": "dieynalene2",
+            "email": "dieylene@gmail.com"
+        }
+    ],
+    "require": {}
+}
